@@ -1,4 +1,4 @@
-# Resy (resy)
+# Resy
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,106 +66,103 @@
 
 Resy is a restaurant reservation and discovery platform owned by American Express. Resy does not maintain a publicly self-serve developer portal; integration is restricted to approved partners (POS, CRM, loyalty, marketing, and discovery) under direct partnership agreements. The primary public surface is the consumer web and mobile app and an embeddable "Book with Resy" booking widget for restaurants. The unofficial internal client API at api.resy.com has been widely reverse-engineered by the community, but it is undocumented, unsupported, and may change without notice.
 
-**URL:** [Visit APIs.json URL](https://raw.githubusercontent.com/api-evangelist/resy/refs/heads/main/apis.yml)
+**Areas:** Hospitality · Reservations · Restaurant · Dining · Booking
 
-**Run:** [Capabilities Using Naftiko](https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=company-api-evangelist&utm_content=repo)
+## Resy on APIs.io
 
-## Tags:
+Everything profiled for Resy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/resy/](https://apis.io/providers/resy/)** — or go straight to one of the APIs or properties below.
 
- - Hospitality, Reservations, Restaurants, Dining, Booking
+### APIs (3)
 
-## Timestamps
+- [Resy Partner API](https://apis.io/apis/resy/partner-api/) — Partner-only REST API for reservations, availability, and restaurant metadata. Access is granted through Resy's partnerships team for approved POS, CRM,…
+- [Resy Booking Widget](https://apis.io/apis/resy/booking-widget/) — Embeddable "Book with Resy" booking button/widget that restaurants and partners can place on their own websites to drive reservations into Resy. This is the…
+- [Resy Internal Web/Mobile API (Undocumented)](https://apis.io/apis/resy/internal-web-api/) — Resy's web and mobile clients communicate with an internal API at api.resy.com. This API is not publicly documented or supported, requires credentials…
 
-- **Created:** 2026-05-08
-- **Modified:** 2026-06-03
+### Published properties
 
-## APIs
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-### Resy Partner API
-Partner-only REST API for reservations, availability, and restaurant metadata. Access is granted through Resy's partnerships team for approved POS, CRM, loyalty, and discovery integrations. No public developer portal or self-serve signup; no public OpenAPI specification is published.
+#### Security (1)
 
-**Human URL:** [https://resy.com/join/integrations/](https://resy.com/join/integrations/)
+Authentication, trust centre, and vulnerability disclosure.
 
-#### Tags:
+- [Resy Domain Security](https://apis.io/security/resy/resy-domain-security/)
 
- - REST, Partner, Reservations
+#### Plans and pricing (1)
 
-#### Properties
+Published plans, tiers and prices.
 
-- [Partners](https://resy.com/join/integrations/)
-- [Contact](mailto:api@resy.com)
+- [Resy Plans Pricing](https://apis.io/plans/resy/resy-plans-pricing/)
 
-### Resy Booking Widget
-Embeddable "Book with Resy" booking button/widget that restaurants and partners can place on their own websites to drive reservations into Resy. This is the primary publicly available integration surface; it is a hosted widget rather than a documented programmatic API.
+#### Rate limits (1)
 
-**Human URL:** [https://resy.com/join/integrations/](https://resy.com/join/integrations/)
+Published request limits.
 
-#### Tags:
+- [Resy Rate Limits](https://apis.io/rate-limits/resy/resy-rate-limits/)
 
- - Widget, Embed, Reservations
+#### FinOps (1)
 
-#### Properties
+What the API costs to run, by operation.
 
-- [Documentation — Booking Button Installation](https://helpdesk.resy.com/en_us/booking-button-installation-Skx_7ueNo)
+- [Resy Finops](https://apis.io/finops/resy/resy-finops/)
 
-### Resy Internal Web/Mobile API (Undocumented)
-Resy's web and mobile clients communicate with an internal API at api.resy.com. This API is not publicly documented or supported, requires credentials extracted from a logged-in session, and is subject to change without notice. The community has reverse-engineered it; the libraries referenced below are unofficial and not affiliated with or endorsed by Resy.
+## Where to find this API
 
-**Human URL:** [https://resy.com/](https://resy.com/)
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-#### Tags:
-
- - Internal, Undocumented, Mobile
-
-#### Properties
-
-- [CodeExamples — resy-cli (Community, Unofficial - Go)](https://github.com/lgrees/resy-cli)
-- [CodeExamples — resy-bot (Community, Unofficial - Python)](https://github.com/jeffknaide/resy-bot)
-- [CodeExamples — resy-booking-bot (Community, Unofficial - Scala)](https://github.com/Alkaar/resy-booking-bot)
-
-## Common Properties
-
-- [Portal](https://resy.com/)
+- [Website](https://www.resy.com/)
 - [Blog](https://blog.resy.com/)
-- [Partners](https://resy.com/join/integrations/)
-- [Contact](mailto:api@resy.com)
-- [GitHubOrganization](https://github.com/resy)
-- [LinkedIn](https://www.linkedin.com/company/resy-inc)
-- [Plans](plans/resy-plans-pricing.yml) — restaurant SaaS + per-cover; partner API contractual (reconciled: false)
-- [RateLimits](rate-limits/resy-rate-limits.yml) — per partner agreement (reconciled: false)
-- [FinOps](finops/resy-finops.yml) — FOCUS-aligned hybrid (reconciled: false)
+- [GitHub](https://github.com/resy)
 
-## Features
+## API Evangelist rating
 
-| Name | Description |
-|------|-------------|
-| Reservation Management | Online table reservations, waitlists, and notify lists for diners and restaurants. |
-| Restaurant Discovery | Editorial dining guides, curated lists (e.g. the Resy 100), and search across cities. |
-| Resy OS | Restaurant-facing operating system for table, guest, and reservation management. |
-| Booking Widget | Embeddable "Book with Resy" button restaurants place on their own sites. |
-| Guest CRM and Notifications | Guestbook, guest communications, and reservation notifications. |
+**Kin Score 12.9** — emerging · rubric 0.24.0 · scored 2026-10-17
 
-## Use Cases
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 6.5 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 5.3 |
 
-| Name | Description |
-|------|-------------|
-| Embed Reservations on a Restaurant Site | Add the "Book with Resy" booking button to a restaurant website to capture bookings. |
-| Sync Reservations with POS and CRM | Approved partners synchronize reservation, guest, and reporting data with POS/CRM systems. |
-| Discovery and Marketing Distribution | Surface restaurant availability through Resy and partner discovery channels. |
+**Agent readiness 1.9** — human-only
 
-## Integrations
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
 
-| Name | Description |
-|------|-------------|
-| POS Systems | Toast, Square, Lightspeed, Aloha, Micros Simphony, Micros 3700, Heartland Xpient, Positouch, Squirrel, Lavu, Maitre D. |
-| Events and Bookings | Tripleseat for private events and group bookings. |
-| CRM and Guest Management | Loyalist, Fishbowl CRM, Bloom Intelligence. |
-| Discovery and Distribution | Reserve with Google, MICHELIN, The Infatuation, Meta, Anthropic, Wine Enthusiast. |
-| Analytics | Google Analytics. |
-| Winery and eCommerce | WineDirect, Commerce7. |
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
-## Maintainers
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/resy/](https://apis.io/providers/resy/).
 
-**FN:** Kin Lane
+## How this profile is made
 
-**Email:** kin@apievangelist.com
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Resy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/resy/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
