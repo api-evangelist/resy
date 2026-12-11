@@ -111,23 +111,26 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.resy.com/)
+- [Documentation](https://apidocs.resy.com/)
+- [Getting started](https://resy.com/join/get-started/)
+- [Pricing](https://resy.com/join/plans-pricing/)
 - [Blog](https://blog.resy.com/)
 - [GitHub](https://github.com/resy)
 
 ## API Evangelist rating
 
-**Kin Score 12.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 12.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 6.5 |
+| Contract quality | 7.8 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 1.9** — human-only
+**Agent readiness 1.8** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -150,8 +153,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/resy/](https://apis.io/providers/resy/).
 
