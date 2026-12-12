@@ -115,6 +115,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://resy.com/join/get-started/)
 - [Pricing](https://resy.com/join/plans-pricing/)
 - [Blog](https://blog.resy.com/)
+- [Terms of service](https://resy.com/terms)
+- [Privacy policy](https://resy.com/privacy)
 - [GitHub](https://github.com/resy)
 
 ## API Evangelist rating
